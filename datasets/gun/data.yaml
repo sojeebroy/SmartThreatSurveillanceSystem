@@ -1,0 +1,14 @@
+train: D:/Digital Image Processing/Project/SmartThreatSurveillanceSystem/datasets/gun/train/images
+val: D:/Digital Image Processing/Project/SmartThreatSurveillanceSystem/datasets/gun/valid/images
+test: D:/Digital Image Processing/Project/SmartThreatSurveillanceSystem/datasets/gun/test/images
+
+nc: 1
+names: ['weapon']
+
+
+roboflow:
+  workspace: mice-yitxj
+  project: weapon-detection-o2hpa
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mice-yitxj/weapon-detection-o2hpa/dataset/4
